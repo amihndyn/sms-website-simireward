@@ -1,0 +1,292 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk — SIMRAP</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="78c47d3dd7f9d676===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy-blue': '#243B64',
+        'on-navy-blue': '#FFFFFF',
+        'muted-gold': '#C6A66B',
+        'on-muted-gold': '#261900',
+        'soft-cream': '#F5F0E6',
+        'on-soft-cream': '#30343B',
+        'dark-charcoal': '#30343B',
+        'light-gray': '#F2F3F5',
+        'pure-white': '#FFFFFF',
+        'light-primary': '#243B64',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EDF0FF',
+        'light-on-primary-container': '#001A40',
+        'light-secondary': '#745A27',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEFD7',
+        'light-on-secondary-container': '#261900',
+        'light-surface': '#F2F3F5',
+        'light-on-surface': '#30343B',
+        'light-surface-card': '#FFFFFF',
+        'light-on-surface-card': '#30343B',
+        'light-surface-cream': '#F5F0E6',
+        'light-on-surface-cream': '#30343B',
+        'light-surface-variant': '#DFE2EB',
+        'light-on-surface-variant': '#43474E',
+        'light-outline': '#8D9199',
+        'light-outline-variant': '#DFE2EB',
+        'light-success': '#006C4A',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#BEFFDC',
+        'light-on-success-container': '#002114',
+        'light-warning': '#904D00',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFEDE3',
+        'light-on-warning-container': '#2F1500',
+        'light-error': '#B91C1C',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFEDEA',
+        'light-on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Montserrat"', 'sans-serif'],
+        'headline': ['"Montserrat"', 'sans-serif'],
+        'title': ['"Montserrat"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen grid grid-cols-1 lg:grid-cols-12">
+    <!-- Left Institutional Panel -->
+    <aside class="lg:col-span-5 bg-light-primary text-light-on-primary p-gutter-xl flex flex-col justify-between gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-xl">
+        <!-- Brand Header -->
+        <div class="flex items-center gap-gutter-md">
+          <div class="w-12 h-12 rounded-lg bg-muted-gold text-on-muted-gold flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[26px]" aria-hidden="true">verified_user</span>
+          </div>
+          <div>
+            <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-primary tracking-tight">SIMRAP</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary/80">Sistem Informasi Reward &amp; Punishment</p>
+          </div>
+        </div>
+
+        <!-- Value Proposition -->
+        <div class="flex flex-col gap-gutter-md pt-gutter-lg">
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-primary text-balance">
+            Pembinaan Karakter Terukur &amp; Transparan
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-primary/85 text-pretty max-w-prose">
+            Platform manajemen kedisiplinan sekolah dan pesantren yang mengedepankan apresiasi prestasi, objektivitas laporan, serta pendampingan positif siswa dan santri.
+          </p>
+        </div>
+
+        <!-- Key Pillars -->
+        <div class="flex flex-col gap-gutter-md pt-gutter-md">
+          <div class="flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-muted-gold text-[22px] mt-0.5 shrink-0" aria-hidden="true">emoji_events</span>
+            <div>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">Apresiasi Perilaku Positif</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary/75">Mencatat prestasi akademik, ibadah, tahfidz, dan akhlak secara terstruktur.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-muted-gold text-[22px] mt-0.5 shrink-0" aria-hidden="true">fact_check</span>
+            <div>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">Verifikasi &amp; Hak Klarifikasi</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary/75">Setiap catatan pelanggaran melalui verifikasi berjenjang dan ruang klarifikasi siswa.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-muted-gold text-[22px] mt-0.5 shrink-0" aria-hidden="true">diversity_3</span>
+            <div>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">Kolaborasi Lembaga &amp; Wali</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary/75 text-balance">Orang tua/wali dapat memantau perkembangan poin dan catatan pembinaan anak.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="pt-gutter-lg border-t border-light-on-primary/15">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary/70">
+          Tahun Pelajaran 2026/2027 · Akses Khusus Internal Lembaga
+        </p>
+      </footer>
+    </aside>
+
+    <!-- Right Login Form Panel -->
+    <main class="lg:col-span-7 flex items-center justify-center p-gutter-lg sm:p-gutter-xl">
+      <div class="w-full max-w-md flex flex-col gap-gutter-lg">
+        <!-- Auth Card -->
+        <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-card text-light-on-surface-card rounded-lg border border-light-outline-variant p-gutter-lg sm:p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+          <header class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary">Masuk ke SIMRAP</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Masukkan email dan kata sandi yang terdaftar pada sistem lembaga.
+            </p>
+          </header>
+
+          <!-- Notice Banner (Soft Cream) -->
+          <div class="bg-light-surface-cream text-light-on-surface-cream rounded-md border border-muted-gold/30 p-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-light-secondary text-[20px] shrink-0 mt-0.5" aria-hidden="true">info</span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-cream">
+              Seluruh akun dikelola oleh Administrator. Masuk menggunakan Google tidak diaktifkan demi keamanan data santri.
+            </p>
+          </div>
+
+          <!-- Feedback Alert (hidden by default) -->
+          <div id="login-feedback" hidden role="alert" class="rounded-md p-gutter-md flex items-start gap-gutter-sm bg-light-success-container text-light-on-success-container">
+            <span class="material-symbols-outlined text-[20px] shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+            <p id="login-feedback-text" data-design-text-token="body-sm" class="font-body text-body-sm"></p>
+          </div>
+
+          <form id="login-form" class="flex flex-col gap-gutter-md" novalidate>
+            <!-- Email Input -->
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Email Lembaga</span>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-light-on-surface-variant text-[20px]">mail</span>
+                <input id="email-input" type="email" required autocomplete="email" inputmode="email" placeholder="nama@lembaga.sch.id" class="w-full rounded-md border border-light-outline-variant bg-light-surface-card pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </div>
+            </label>
+
+            <!-- Password Input -->
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <label for="password-input" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Kata Sandi</label>
+                <a href="#reset-password" class="font-label text-label-sm text-light-primary hover:underline">Lupa kata sandi?</a>
+              </div>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-light-on-surface-variant text-[20px]">lock</span>
+                <input id="password-input" type="password" required autocomplete="current-password" placeholder="Masukkan kata sandi" class="w-full rounded-md border border-light-outline-variant bg-light-surface-card pl-10 pr-11 py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <button id="toggle-password" type="button" aria-label="Tampilkan kata sandi" class="absolute right-2 inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-surface-variant hover:bg-light-surface-variant/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+                  <span id="toggle-password-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">visibility</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Remember Session -->
+            <label class="inline-flex items-center gap-gutter-sm cursor-pointer">
+              <input type="checkbox" class="rounded-sm border-light-outline-variant text-light-primary focus:ring-light-primary">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Pertahankan sesi pada perangkat ini</span>
+            </label>
+
+            <!-- Primary Submit Button -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full mt-gutter-xs inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-navy-blue/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">login</span>
+              <span data-design-text-token="label-lg">Masuk ke Sistem</span>
+            </button>
+          </form>
+        </section>
+
+        <!-- Help Footer -->
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-center">
+          Belum memiliki akun atau terkendala akses? Hubungi Tata Usaha / Super Admin lembaga.
+        </p>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const toggleBtn = document.getElementById('toggle-password');
+      const passwordInput = document.getElementById('password-input');
+      const toggleIcon = document.getElementById('toggle-password-icon');
+      const loginForm = document.getElementById('login-form');
+      const emailInput = document.getElementById('email-input');
+      const feedbackBox = document.getElementById('login-feedback');
+      const feedbackText = document.getElementById('login-feedback-text');
+
+      toggleBtn.addEventListener('click', function () {
+        const isPassword = passwordInput.type === 'password';
+        passwordInput.type = isPassword ? 'text' : 'password';
+        toggleIcon.textContent = isPassword ? 'visibility_off' : 'visibility';
+        toggleBtn.setAttribute('aria-label', isPassword ? 'Sembunyikan kata sandi' : 'Tampilkan kata sandi');
+      });
+
+      loginForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const email = emailInput.value.trim();
+        const password = passwordInput.value;
+
+        feedbackBox.hidden = false;
+        if (!email || !password) {
+          feedbackBox.className = 'rounded-md p-gutter-md flex items-start gap-gutter-sm bg-light-error-container text-light-on-error-container';
+          feedbackBox.querySelector('.material-symbols-outlined').textContent = 'error';
+          feedbackText.textContent = 'Harap isi email lembaga dan kata sandi terlebih dahulu.';
+          return;
+        }
+
+        feedbackBox.className = 'rounded-md p-gutter-md flex items-start gap-gutter-sm bg-light-success-container text-light-on-success-container';
+        feedbackBox.querySelector('.material-symbols-outlined').textContent = 'check_circle';
+        feedbackText.textContent = 'Validasi berhasil untuk ' + email + '. Mengarahkan ke Dashboard sesuai hak akses...';
+      });
+    })();
+  </script>
+
+
+</body></html>

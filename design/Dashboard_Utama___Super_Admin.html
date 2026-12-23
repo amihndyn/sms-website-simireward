@@ -1,0 +1,705 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Utama — SIMRAP</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="78c47d3dd7f9d676===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy-blue': '#243B64',
+        'on-navy-blue': '#FFFFFF',
+        'muted-gold': '#C6A66B',
+        'on-muted-gold': '#261900',
+        'soft-cream': '#F5F0E6',
+        'on-soft-cream': '#30343B',
+        'dark-charcoal': '#30343B',
+        'light-gray': '#F2F3F5',
+        'pure-white': '#FFFFFF',
+        'light-primary': '#243B64',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#EDF0FF',
+        'light-on-primary-container': '#001A40',
+        'light-secondary': '#745A27',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEFD7',
+        'light-on-secondary-container': '#261900',
+        'light-surface': '#F2F3F5',
+        'light-on-surface': '#30343B',
+        'light-surface-card': '#FFFFFF',
+        'light-on-surface-card': '#30343B',
+        'light-surface-cream': '#F5F0E6',
+        'light-on-surface-cream': '#30343B',
+        'light-surface-variant': '#DFE2EB',
+        'light-on-surface-variant': '#43474E',
+        'light-outline': '#8D9199',
+        'light-outline-variant': '#DFE2EB',
+        'light-success': '#006C4A',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#BEFFDC',
+        'light-on-success-container': '#002114',
+        'light-warning': '#904D00',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFEDE3',
+        'light-on-warning-container': '#2F1500',
+        'light-error': '#B91C1C',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFEDEA',
+        'light-on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Montserrat"', 'sans-serif'],
+        'headline': ['"Montserrat"', 'sans-serif'],
+        'title': ['"Montserrat"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-light-surface">
+    <!-- Mobile Sidebar Backdrop -->
+    <div id="sidebar-backdrop" hidden class="fixed inset-0 bg-dark-charcoal/40 z-30 lg:hidden"></div>
+
+    <!-- Persistent Left Sidebar (Super Admin) -->
+    <aside id="app-sidebar" class="fixed inset-y-0 left-0 z-40 w-[260px] min-h-screen bg-light-primary text-light-on-primary flex flex-col justify-between transform -translate-x-full lg:translate-x-0 lg:static transition-transform duration-surface-enter ease-surface-enter shrink-0">
+      <div class="flex flex-col">
+        <!-- Brand Header -->
+        <div class="px-gutter-lg py-gutter-lg border-b border-light-on-primary/15 flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-9 h-9 rounded-md bg-muted-gold text-on-muted-gold flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified_user</span>
+            </div>
+            <div>
+              <p data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-primary leading-none">SIMRAP</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary/70 mt-0.5">Pembinaan Karakter</p>
+            </div>
+          </div>
+          <button id="close-sidebar" type="button" aria-label="Tutup menu" class="lg:hidden inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-primary/80 hover:bg-light-on-primary/10">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- Navigation Menu -->
+        <nav aria-label="Navigasi Utama" class="px-gutter-md py-gutter-md flex flex-col gap-gutter-xs">
+          <a href="#dashboard" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-md bg-muted-gold text-on-muted-gold font-label text-label-md">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-md">Dashboard</span>
+          </a>
+          <a href="#siswa" class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded-md text-light-on-primary/85 hover:bg-light-on-primary/10 font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span>
+            <span data-design-text-token="label-md">Data Siswa/Santri</span>
+          </a>
+          <a href="#pengguna" class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded-md text-light-on-primary/85 hover:bg-light-on-primary/10 font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">manage_accounts</span>
+            <span data-design-text-token="label-md">Data Pengguna</span>
+          </a>
+          <a href="#master-reward" class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded-md text-light-on-primary/85 hover:bg-light-on-primary/10 font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">workspace_premium</span>
+            <span data-design-text-token="label-md">Master Reward</span>
+          </a>
+          <a href="#master-punishment" class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded-md text-light-on-primary/85 hover:bg-light-on-primary/10 font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">gavel</span>
+            <span data-design-text-token="label-md">Master Punishment</span>
+          </a>
+          <a href="#transaksi-reward" class="flex items-center justify-between gap-gutter-sm px-gutter-md py-2 rounded-md text-light-on-primary/85 hover:bg-light-on-primary/10 font-label text-label-md transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">thumb_up</span>
+              <span data-design-text-token="label-md">Transaksi Reward</span>
+            </span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-light-on-primary/20 text-light-on-primary font-label text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">7</span>
+            </span>
+          </a>
+          <a href="#transaksi-punishment" class="flex items-center justify-between gap-gutter-sm px-gutter-md py-2 rounded-md text-light-on-primary/85 hover:bg-light-on-primary/10 font-label text-label-md transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">report</span>
+              <span data-design-text-token="label-md">Transaksi Punishment</span>
+            </span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-muted-gold text-on-muted-gold font-label text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">3</span>
+            </span>
+          </a>
+          <a href="#akumulasi-poin" class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded-md text-light-on-primary/85 hover:bg-light-on-primary/10 font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calculate</span>
+            <span data-design-text-token="label-md">Akumulasi Poin</span>
+          </a>
+          <a href="#pembinaan" class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded-md text-light-on-primary/85 hover:bg-light-on-primary/10 font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">volunteer_activism</span>
+            <span data-design-text-token="label-md">Pembinaan</span>
+          </a>
+          <a href="#klarifikasi" class="flex items-center justify-between gap-gutter-sm px-gutter-md py-2 rounded-md text-light-on-primary/85 hover:bg-light-on-primary/10 font-label text-label-md transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">forum</span>
+              <span data-design-text-token="label-md">Klarifikasi</span>
+            </span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-light-on-primary/20 text-light-on-primary font-label text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm">2</span>
+            </span>
+          </a>
+          <a href="#penghargaan" class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded-md text-light-on-primary/85 hover:bg-light-on-primary/10 font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">military_tech</span>
+            <span data-design-text-token="label-md">Penghargaan</span>
+          </a>
+          <a href="#laporan" class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded-md text-light-on-primary/85 hover:bg-light-on-primary/10 font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">assessment</span>
+            <span data-design-text-token="label-md">Laporan</span>
+          </a>
+          <a href="#pengaturan" class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded-md text-light-on-primary/85 hover:bg-light-on-primary/10 font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-md">Pengaturan Sistem</span>
+          </a>
+          <a href="#audit-log" class="flex items-center gap-gutter-sm px-gutter-md py-2 rounded-md text-light-on-primary/85 hover:bg-light-on-primary/10 font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">history</span>
+            <span data-design-text-token="label-md">Audit Log</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Sidebar Footer -->
+      <div class="px-gutter-lg py-gutter-md border-t border-light-on-primary/15">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-primary/70">SIMRAP v1.0 · Mode Simulasi</p>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Topbar -->
+      <header class="sticky top-0 z-20 bg-light-surface-card border-b border-light-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <button id="open-sidebar" type="button" aria-label="Buka menu navigasi" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-md border border-light-outline-variant text-light-on-surface hover:bg-light-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+          <div>
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary">Dashboard Utama</h1>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Ringkasan kedisiplinan &amp; pembinaan · TP 2026/2027 (Ganjil)</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-md">
+          <!-- Quick Actions -->
+          <div class="hidden sm:flex items-center gap-gutter-sm">
+            <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-light-surface-card text-light-primary border border-light-outline-variant font-label text-label-md hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">report_problem</span>
+              <span data-design-text-token="label-md">Catat Pelanggaran</span>
+            </button>
+            <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-light-primary text-light-on-primary font-label text-label-md hover:bg-navy-blue/90 transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add_circle</span>
+              <span data-design-text-token="label-md">Catat Reward</span>
+            </button>
+          </div>
+
+          <!-- Notification Bell -->
+          <button type="button" aria-label="Notifikasi (4 belum dibaca)" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface-variant hover:bg-light-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">notifications</span>
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" class="absolute top-2 right-2 w-2.5 h-2.5 rounded-full bg-light-error"></span>
+          </button>
+
+          <!-- User Profile -->
+          <div class="flex items-center gap-gutter-sm pl-gutter-sm border-l border-light-outline-variant">
+            <div class="w-9 h-9 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center font-headline text-label-md shrink-0">AH</div>
+            <div class="hidden md:block">
+              <p data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface leading-tight">Ust. Ahmad Hidayat</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant leading-tight">Super Admin</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Dashboard Content -->
+      <main class="p-gutter-lg flex flex-col gap-gutter-lg max-w-[1440px] w-full mx-auto">
+        <!-- Filter Bar -->
+        <section aria-label="Filter Data Dashboard" class="bg-light-surface-card rounded-lg border border-light-outline-variant p-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <select aria-label="Tahun Ajaran" class="rounded-md border-light-outline-variant bg-light-surface-card font-body text-body-sm text-light-on-surface py-1.5 pl-3 pr-8 focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option>TP 2026/2027</option>
+              <option>TP 2025/2026</option>
+            </select>
+            <select aria-label="Semester" class="rounded-md border-light-outline-variant bg-light-surface-card font-body text-body-sm text-light-on-surface py-1.5 pl-3 pr-8 focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option>Semester Ganjil</option>
+              <option>Semester Genap</option>
+            </select>
+            <select aria-label="Kelas" class="rounded-md border-light-outline-variant bg-light-surface-card font-body text-body-sm text-light-on-surface py-1.5 pl-3 pr-8 focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option>Semua Kelas</option>
+              <option>X IPA 1</option>
+              <option>XI IPA 1</option>
+              <option>XII IPS 2</option>
+            </select>
+            <select aria-label="Kamar Asrama" class="rounded-md border-light-outline-variant bg-light-surface-card font-body text-body-sm text-light-on-surface py-1.5 pl-3 pr-8 focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option>Semua Kamar</option>
+              <option>Asrama Al-Farabi</option>
+              <option>Asrama Ibnu Sina</option>
+              <option>Asrama Al-Khawarizmi</option>
+            </select>
+          </div>
+          <div class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">calendar_today</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Periode: 1 Jul – 22 Des 2026</span>
+          </div>
+        </section>
+
+        <!-- Primary KPI Cards -->
+        <section aria-label="Statistik Utama" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-gutter-md items-stretch">
+          <!-- KPI 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-card rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Siswa / Santri Aktif</h2>
+              <span class="w-9 h-9 rounded-md bg-light-primary-container text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">groups</span>
+              </span>
+            </header>
+            <p data-design-text-token="display-lg" class="font-display text-display-lg-mobile sm:text-display-lg text-light-on-surface tabular-nums">482</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-balance">18 kelas · 12 kamar asrama aktif</p>
+          </article>
+
+          <!-- KPI 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-card rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Total Reward Disetujui</h2>
+              <span class="w-9 h-9 rounded-md bg-light-success-container text-light-success flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">emoji_events</span>
+              </span>
+            </header>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <p data-design-text-token="display-lg" class="font-display text-display-lg-mobile sm:text-display-lg text-light-on-surface tabular-nums">1.248</p>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-success tabular-nums min-w-0">+14.620 poin</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-success">Naik 14% dibanding bulan lalu</p>
+          </article>
+
+          <!-- KPI 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-card rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Pelanggaran Tercatat</h2>
+              <span class="w-9 h-9 rounded-md bg-light-error-container text-light-error flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">assignment_late</span>
+              </span>
+            </header>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <p data-design-text-token="display-lg" class="font-display text-display-lg-mobile sm:text-display-lg text-light-on-surface tabular-nums">186</p>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-error tabular-nums min-w-0">-1.940 poin</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-success">Turun 8% setelah program pembinaan</p>
+          </article>
+
+          <!-- KPI 4 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-card rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-sm">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Antrean Verifikasi</h2>
+              <span class="w-9 h-9 rounded-md bg-light-warning-container text-light-warning flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">pending_actions</span>
+              </span>
+            </header>
+            <p data-design-text-token="display-lg" class="font-display text-display-lg-mobile sm:text-display-lg text-light-on-surface tabular-nums">10</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-warning">7 pengajuan reward · 3 laporan pelanggaran</p>
+          </article>
+        </section>
+
+        <!-- Charts Row -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <!-- Monthly Trend Chart (7 cols) -->
+          <article class="lg:col-span-7 bg-light-surface-card rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <header class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div>
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Tren Reward &amp; Punishment Bulanan</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Perbandingan jumlah transaksi terverifikasi Juli – Desember 2026</p>
+              </div>
+              <div class="flex items-center gap-gutter-md">
+                <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-surface">
+                  <span class="w-3 h-3 rounded-sm bg-light-primary inline-block"></span> Reward
+                </span>
+                <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-surface">
+                  <span class="w-3 h-3 rounded-sm bg-muted-gold inline-block"></span> Punishment
+                </span>
+              </div>
+            </header>
+
+            <!-- Bar Chart Visualization -->
+            <div class="pt-gutter-md">
+              <div class="grid grid-cols-6 gap-gutter-sm items-end h-52 border-b border-light-outline-variant pb-gutter-sm px-gutter-sm">
+                <!-- Jul -->
+                <div class="flex flex-col items-center justify-end gap-1 h-full">
+                  <div class="flex items-end gap-1.5 h-40 w-full justify-center">
+                    <div class="w-5 sm:w-7 rounded-t-sm bg-light-primary" style="height: 62%;" title="Reward Juli: 165"></div>
+                    <div class="w-5 sm:w-7 rounded-t-sm bg-muted-gold" style="height: 24%;" title="Punishment Juli: 38"></div>
+                  </div>
+                </div>
+                <!-- Agu -->
+                <div class="flex flex-col items-center justify-end gap-1 h-full">
+                  <div class="flex items-end gap-1.5 h-40 w-full justify-center">
+                    <div class="w-5 sm:w-7 rounded-t-sm bg-light-primary" style="height: 70%;" title="Reward Agustus: 188"></div>
+                    <div class="w-5 sm:w-7 rounded-t-sm bg-muted-gold" style="height: 21%;" title="Punishment Agustus: 34"></div>
+                  </div>
+                </div>
+                <!-- Sep -->
+                <div class="flex flex-col items-center justify-end gap-1 h-full">
+                  <div class="flex items-end gap-1.5 h-40 w-full justify-center">
+                    <div class="w-5 sm:w-7 rounded-t-sm bg-light-primary" style="height: 78%;" title="Reward September: 208"></div>
+                    <div class="w-5 sm:w-7 rounded-t-sm bg-muted-gold" style="height: 19%;" title="Punishment September: 31"></div>
+                  </div>
+                </div>
+                <!-- Okt -->
+                <div class="flex flex-col items-center justify-end gap-1 h-full">
+                  <div class="flex items-end gap-1.5 h-40 w-full justify-center">
+                    <div class="w-5 sm:w-7 rounded-t-sm bg-light-primary" style="height: 82%;" title="Reward Oktober: 219"></div>
+                    <div class="w-5 sm:w-7 rounded-t-sm bg-muted-gold" style="height: 17%;" title="Punishment Oktober: 29"></div>
+                  </div>
+                </div>
+                <!-- Nov -->
+                <div class="flex flex-col items-center justify-end gap-1 h-full">
+                  <div class="flex items-end gap-1.5 h-40 w-full justify-center">
+                    <div class="w-5 sm:w-7 rounded-t-sm bg-light-primary" style="height: 88%;" title="Reward November: 230"></div>
+                    <div class="w-5 sm:w-7 rounded-t-sm bg-muted-gold" style="height: 16%;" title="Punishment November: 28"></div>
+                  </div>
+                </div>
+                <!-- Des -->
+                <div class="flex flex-col items-center justify-end gap-1 h-full">
+                  <div class="flex items-end gap-1.5 h-40 w-full justify-center">
+                    <div class="w-5 sm:w-7 rounded-t-sm bg-light-primary" style="height: 92%;" title="Reward Desember: 238"></div>
+                    <div class="w-5 sm:w-7 rounded-t-sm bg-muted-gold" style="height: 14%;" title="Punishment Desember: 26"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="grid grid-cols-6 gap-gutter-sm pt-gutter-sm text-center">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Jul</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Agu</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Sep</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Okt</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Nov</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Des</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Category Distribution (5 cols) -->
+          <article class="lg:col-span-5 bg-light-surface-card rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <header class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Distribusi Kategori</h2>
+                <div role="tablist" class="inline-flex rounded-md bg-light-surface p-1 border border-light-outline-variant">
+                  <button id="tab-reward" role="tab" aria-selected="true" type="button" class="px-gutter-sm py-1 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm">Reward</button>
+                  <button id="tab-punishment" role="tab" aria-selected="false" type="button" class="px-gutter-sm py-1 rounded-sm text-light-on-surface-variant font-label text-label-sm">Pelanggaran</button>
+                </div>
+              </div>
+            </header>
+
+            <!-- Reward Distribution Panel -->
+            <div id="panel-reward" class="flex flex-col gap-gutter-md">
+              <div class="flex flex-col gap-1">
+                <div class="flex justify-between text-body-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Ibadah Berjamaah</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">38% (474)</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-light-surface">
+                  <div class="h-2.5 rounded-full bg-light-primary" style="width: 38%"></div>
+                </div>
+              </div>
+              <div class="flex flex-col gap-1">
+                <div class="flex justify-between text-body-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Tahfidz &amp; Target Hafalan</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">26% (324)</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-light-surface">
+                  <div class="h-2.5 rounded-full bg-muted-gold" style="width: 26%"></div>
+                </div>
+              </div>
+              <div class="flex flex-col gap-1">
+                <div class="flex justify-between text-body-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Kedisiplinan &amp; Tepat Waktu</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">21% (262)</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-light-surface">
+                  <div class="h-2.5 rounded-full bg-light-success" style="width: 21%"></div>
+                </div>
+              </div>
+              <div class="flex flex-col gap-1">
+                <div class="flex justify-between text-body-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Akademik &amp; Prestasi Lomba</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">15% (188)</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-light-surface">
+                  <div class="h-2.5 rounded-full bg-light-secondary" style="width: 15%"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Punishment Distribution Panel (hidden initially) -->
+            <div id="panel-punishment" hidden class="flex flex-col gap-gutter-md">
+              <div class="flex flex-col gap-1">
+                <div class="flex justify-between text-body-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Ringan — Keterlambatan</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">52% (97)</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-light-surface">
+                  <div class="h-2.5 rounded-full bg-light-warning" style="width: 52%"></div>
+                </div>
+              </div>
+              <div class="flex flex-col gap-1">
+                <div class="flex justify-between text-body-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Ringan — Kerapian &amp; Atribut</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">28% (52)</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-light-surface">
+                  <div class="h-2.5 rounded-full bg-muted-gold" style="width: 28%"></div>
+                </div>
+              </div>
+              <div class="flex flex-col gap-1">
+                <div class="flex justify-between text-body-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Sedang — Tugas Piket &amp; Kegiatan</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">16% (30)</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-light-surface">
+                  <div class="h-2.5 rounded-full bg-light-error" style="width: 16%"></div>
+                </div>
+              </div>
+              <div class="flex flex-col gap-1">
+                <div class="flex justify-between text-body-sm">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">Berat — Evaluasi Pimpinan</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">4% (7)</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-light-surface">
+                  <div class="h-2.5 rounded-full bg-dark-charcoal" style="width: 4%"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- Bottom Lists Row -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Top Reward Students -->
+          <article class="bg-light-surface-card rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Siswa / Santri Teladan</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Akumulasi poin reward tertinggi (tampilan internal)</p>
+              </div>
+              <a href="#penghargaan" data-design-text-token="label-md" class="font-label text-label-md text-light-primary hover:underline">Lihat semua</a>
+            </header>
+
+            <div data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="w-full overflow-x-auto rounded-md border border-light-outline-variant">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-light-surface border-b border-light-outline-variant">
+                  <tr>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant">Nama</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant">Kelas / Kamar</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant text-right">Saldo</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant">
+                  <tr class="hover:bg-light-surface/50">
+                    <td class="px-gutter-md py-3">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface font-medium">Muhammad Rizki Pratama</span>
+                    </td>
+                    <td class="px-gutter-md py-3">
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">XI IPA 1 · Al-Farabi</span>
+                    </td>
+                    <td class="px-gutter-md py-3 text-right">
+                      <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-success-container text-light-on-success-container font-label text-label-sm tabular-nums">+95</span>
+                    </td>
+                  </tr>
+                  <tr class="hover:bg-light-surface/50">
+                    <td class="px-gutter-md py-3">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface font-medium">Aisyah Nurul Hidayah</span>
+                    </td>
+                    <td class="px-gutter-md py-3">
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">XII IPA 2 · Khadijah</span>
+                    </td>
+                    <td class="px-gutter-md py-3 text-right">
+                      <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-success-container text-light-on-success-container font-label text-label-sm tabular-nums">+85</span>
+                    </td>
+                  </tr>
+                  <tr class="hover:bg-light-surface/50">
+                    <td class="px-gutter-md py-3">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface font-medium">Fadhlan Hakim Ramadhani</span>
+                    </td>
+                    <td class="px-gutter-md py-3">
+                      <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">X IPA 1 · Ibnu Sina</span>
+                    </td>
+                    <td class="px-gutter-md py-3 text-right">
+                      <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-success-container text-light-on-success-container font-label text-label-sm tabular-nums">+75</span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- Needs Guidance / Attention -->
+          <article class="bg-light-surface-card rounded-lg border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Membutuhkan Pembinaan</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Prioritas pendampingan wali kelas, musyrif, dan tim BK</p>
+              </div>
+              <a href="#pembinaan" data-design-text-token="label-md" class="font-label text-label-md text-light-primary hover:underline">Kelola</a>
+            </header>
+
+            <div class="bg-light-surface-cream text-light-on-surface-cream rounded-md border border-muted-gold/30 px-gutter-md py-gutter-sm flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-secondary text-[18px] shrink-0" aria-hidden="true">volunteer_activism</span>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-cream">
+                Pembinaan bersifat dialogis dan rahasia; catatan konseling hanya dapat diakses petugas berwenang.
+              </p>
+            </div>
+
+            <div data-component-id="table-interactive" data-component-type="table" data-component-variant="interactive" class="w-full overflow-x-auto rounded-md border border-light-outline-variant">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-light-surface border-b border-light-outline-variant">
+                  <tr>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant">Nama</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant">Level</th>
+                    <th scope="col" class="px-gutter-md py-gutter-sm font-label text-label-md text-light-on-surface-variant text-right">Saldo</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant">
+                  <tr class="hover:bg-light-surface/50">
+                    <td class="px-gutter-md py-3">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface font-medium">Bagus Setiawan</span>
+                    </td>
+                    <td class="px-gutter-md py-3">
+                      <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm">Pembinaan BK</span>
+                    </td>
+                    <td class="px-gutter-md py-3 text-right">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-light-error font-medium tabular-nums">-25</span>
+                    </td>
+                  </tr>
+                  <tr class="hover:bg-light-surface/50">
+                    <td class="px-gutter-md py-3">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface font-medium">Dimas Anggara Putra</span>
+                    </td>
+                    <td class="px-gutter-md py-3">
+                      <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-warning-container text-light-on-warning-container font-label text-label-sm">Perlu Perhatian</span>
+                    </td>
+                    <td class="px-gutter-md py-3 text-right">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-light-warning font-medium tabular-nums">-15</span>
+                    </td>
+                  </tr>
+                  <tr class="hover:bg-light-surface/50">
+                    <td class="px-gutter-md py-3">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface font-medium">Rafi Maulana Yusuf</span>
+                    </td>
+                    <td class="px-gutter-md py-3">
+                      <span data-component-id="badge-warning" data-component-type="badge" data-component-variant="warning" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-warning-container text-light-on-warning-container font-label text-label-sm">Perlu Perhatian</span>
+                    </td>
+                    <td class="px-gutter-md py-3 text-right">
+                      <span data-design-text-token="body-md" class="font-body text-body-md text-light-warning font-medium tabular-nums">-10</span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const openBtn = document.getElementById('open-sidebar');
+      const closeBtn = document.getElementById('close-sidebar');
+      const sidebar = document.getElementById('app-sidebar');
+      const backdrop = document.getElementById('sidebar-backdrop');
+
+      function openSidebar() {
+        sidebar.classList.remove('-translate-x-full');
+        backdrop.hidden = false;
+      }
+      function closeSidebar() {
+        sidebar.classList.add('-translate-x-full');
+        backdrop.hidden = true;
+      }
+      if (openBtn) openBtn.addEventListener('click', openSidebar);
+      if (closeBtn) closeBtn.addEventListener('click', closeSidebar);
+      if (backdrop) backdrop.addEventListener('click', closeSidebar);
+
+      const tabReward = document.getElementById('tab-reward');
+      const tabPunishment = document.getElementById('tab-punishment');
+      const panelReward = document.getElementById('panel-reward');
+      const panelPunishment = document.getElementById('panel-punishment');
+
+      tabReward.addEventListener('click', function () {
+        tabReward.setAttribute('aria-selected', 'true');
+        tabPunishment.setAttribute('aria-selected', 'false');
+        tabReward.className = 'px-gutter-sm py-1 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm';
+        tabPunishment.className = 'px-gutter-sm py-1 rounded-sm text-light-on-surface-variant font-label text-label-sm';
+        panelReward.hidden = false;
+        panelPunishment.hidden = true;
+      });
+
+      tabPunishment.addEventListener('click', function () {
+        tabPunishment.setAttribute('aria-selected', 'true');
+        tabReward.setAttribute('aria-selected', 'false');
+        tabPunishment.className = 'px-gutter-sm py-1 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm';
+        tabReward.className = 'px-gutter-sm py-1 rounded-sm text-light-on-surface-variant font-label text-label-sm';
+        panelPunishment.hidden = false;
+        panelReward.hidden = true;
+      });
+    })();
+  </script>
+
+
+</body></html>

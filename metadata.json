@@ -1,0 +1,6 @@
+{
+  "name": "SIMRAP — Sistem Informasi Reward & Punishment",
+  "description": "Platform manajemen kedisiplinan dan pembinaan karakter siswa/santri yang terukur, objektif, dan transparan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

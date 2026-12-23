@@ -1,0 +1,155 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-blue: #243B64;
+  --color-on-navy-blue: #FFFFFF;
+  --color-muted-gold: #C6A66B;
+  --color-on-muted-gold: #261900;
+  --color-soft-cream: #F5F0E6;
+  --color-on-soft-cream: #30343B;
+  --color-dark-charcoal: #30343B;
+  --color-light-gray: #F2F3F5;
+  --color-pure-white: #FFFFFF;
+
+  --color-light-primary: #243B64;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #EDF0FF;
+  --color-light-on-primary-container: #001A40;
+  --color-light-secondary: #745A27;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFEFD7;
+  --color-light-on-secondary-container: #261900;
+  --color-light-surface: #F2F3F5;
+  --color-light-on-surface: #30343B;
+  --color-light-surface-card: #FFFFFF;
+  --color-light-on-surface-card: #30343B;
+  --color-light-surface-cream: #F5F0E6;
+  --color-light-on-surface-cream: #30343B;
+  --color-light-surface-variant: #DFE2EB;
+  --color-light-on-surface-variant: #43474E;
+  --color-light-outline: #8D9199;
+  --color-light-outline-variant: #DFE2EB;
+  --color-light-success: #006C4A;
+  --color-light-on-success: #FFFFFF;
+  --color-light-success-container: #BEFFDC;
+  --color-light-on-success-container: #002114;
+  --color-light-warning: #904D00;
+  --color-light-on-warning: #FFFFFF;
+  --color-light-warning-container: #FFEDE3;
+  --color-light-on-warning-container: #2F1500;
+  --color-light-error: #B91C1C;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFEDEA;
+  --color-light-on-error-container: #410002;
+
+  --font-display: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-title: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "Poppins", ui-sans-serif, system-ui, sans-serif;
+
+  --text-display-lg: 36px;
+  --text-display-lg--line-height: 44px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 700;
+
+  --text-display-lg-mobile: 28px;
+  --text-display-lg-mobile--line-height: 36px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 700;
+
+  --text-headline-lg: 24px;
+  --text-headline-lg--line-height: 32px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-md: 20px;
+  --text-headline-md--line-height: 28px;
+  --text-headline-md--letter-spacing: 0px;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-lg: 18px;
+  --text-title-lg--line-height: 24px;
+  --text-title-lg--letter-spacing: 0px;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 22px;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 12px;
+  --text-body-sm--line-height: 18px;
+  --text-body-sm--letter-spacing: 0px;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-lg--font-weight: 500;
+
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.2px;
+  --text-label-md--font-weight: 500;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--letter-spacing: 0.3px;
+  --text-label-sm--font-weight: 500;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 32px;
+  --spacing-page-margin: 24px;
+
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button:not(:disabled),
+  a[href],
+  select:not(:disabled) {
+    cursor: pointer;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
